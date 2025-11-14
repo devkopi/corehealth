@@ -1,0 +1,38 @@
+name: CoreHealth
+version: '${project.version}'
+main: org.ccoding.corehealth.CoreHealth
+authors: [ccoding]
+description: Provides simple health and hunger restoration commands for players.
+commands:
+  feed:
+    description: Refill your entire hunger bar.
+    usage: /feed
+    permission: corehealth.feed
+  health:
+    description: Refill your entire health bar.
+    usage: /health
+    permission: corehealth.health
+  corehealth:
+    description: Main command for CoreHealth
+    usage: /corehealth <help|reload>
+
+permissions:
+  corehealth.feed:
+    description: Allows a non-OP player to use the /feed command.
+    default: true
+
+  corehealth.feed.others:
+    description: Allows the /feed command to be used on other players (requires OP).
+    default: op
+
+  corehealth.health:
+    description: Allows a non-OP player to use the /health command.
+    default: true
+
+  corehealth.health.others:
+    description: Allows the /health command to be used on other players (requires OP).
+    default: op
+
+  corehealth.reload:
+    description: Reload plugin and configuration.
+    default: op

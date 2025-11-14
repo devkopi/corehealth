@@ -1,0 +1,12 @@
+prefix: "&b[CoreHealth] "
+
+messages:
+  no_permission: "&cYou don't have permission to do that."
+  player_not_found: "&cThat player is not online."
+  reload_succes: "&aConfiguration reloaded successfully!"
+  unknown_command: "&cUnknown command. Use /corehealth help"
+  connected_player: "&cYou must specify a connected player."
+  hunger_bar_full: "&cYour hunger bar is already full."
+  fully_fed: "&aYou have been fully fed."
+  health_bar_full: "&cYour health bar is already full."
+  fully_health: "&aYou have fully restored your health."
