@@ -11,7 +11,7 @@ CoreHealth — a lightweight Spigot plugin to quickly restore player hunger and 
 
 ---
 # Installation
-1. Download the plugin from [Spigot](https://www.spigotmc.org/resources/corehealth.130165/)
+1. Download the plugin from [Spigot](https://www.spigotmc.org/resources/corehealth.130165/) | [Modrinth](https://modrinth.com/plugin/corehealth)
 2. Place the plugin in the `plugins` folder of your Spigot server
 3. Restart/Start your server
 
